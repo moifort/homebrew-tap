@@ -1,6 +1,6 @@
 cask "dictate" do
-  version "1.10.0"
-  sha256 "5f870d07908f425036f2bf763150c10166b983681556a80b4365d2f97f062ff8"
+  version "1.11.0"
+  sha256 "5466f487aa8f5be85250f2c19644621ac216b862a9846772bba3cdaf9f39c50e"
 
   url "https://github.com/moifort/dictate/releases/download/v#{version}/Dictate-#{version}.dmg"
   name "Dictate"
