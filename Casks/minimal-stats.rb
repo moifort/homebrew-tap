@@ -1,8 +1,8 @@
 # The token is minimal-stats, not stats: homebrew/cask's `stats` (exelban)
 # installs another app also named Stats.app.
 cask "minimal-stats" do
-  version "1.12.3"
-  sha256 "b5e5956a45605cf8f5db429ac9c3e695776450aab60463cb6c5a402ef8708b7b"
+  version "1.12.4"
+  sha256 "9e649c659578290ca52f67e6c762cf379add5265f275b0c9eb8aa7ea1a45b3df"
 
   url "https://github.com/moifort/minimal-stats/releases/download/v#{version}/Stats.dmg"
   name "Stats"
